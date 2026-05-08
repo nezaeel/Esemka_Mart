@@ -1,0 +1,16 @@
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\bin\Debug\EsemkaMart.exe.config
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\bin\Debug\EsemkaMart.exe
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\bin\Debug\EsemkaMart.pdb
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.MainForm.resources
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.MemberForm.resources
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.LoginForm.resources
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.Properties.Resources.resources
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.exe
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.pdb
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.exe.config
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.Manage_Promo.resources
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.ManagePromo.resources
+C:\Users\HP\source\repos\EsemkaMart\EsemkaMart\obj\Debug\EsemkaMart.ProductForm.resources
